@@ -4,7 +4,7 @@
 
 - 이름: DailyReceipt
 
-- 부제: Todo List, Pomodoro Timer
+- 부제: Todo List with Pomodoro Time
 
 - 프로모션 텍스트: "당신의 하루를 영수증에 담아드려요."
 
