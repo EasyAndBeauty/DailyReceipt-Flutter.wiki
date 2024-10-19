@@ -2,7 +2,7 @@
 
 ## 📝 Text
 
-- 이름: DailyReceipt
+- 이름: Daily Receipt
 
 - 부제: Todo List with Pomodoro Time
 
