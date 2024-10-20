@@ -35,6 +35,42 @@
 - 저작권: 
 - 앱 미리보기 및 스크린샷:
 
+# Daily Receipt v1.0.0 info
+
+## 📝 Text
+
+- 이름: Daily Receipt
+
+- 부제: Todo List with Pomodoro Time
+
+- 프로모션 텍스트: We RECEIPT your day for you 
+
+- 설명:
+```
+■ Daily Receipt
+- Settle all your achievements from today on a receipt.
+
+■ Save Your Receipt
+- Complete your tasks and enjoy the feeling of accomplishment.
+
+■ Time-Tracking Timer
+- Tap on a task to track your time and manage it efficeiently
+
+■ Monthly Achievement
+- View your monthly achievements at a glance.
+
+■ Weekly Task Management
+- Add and plan your tasks on a weekly basis.
+```
+
+- 지원 URL:
+- 마케팅 URL: https://url.kr/uw5q8k
+- 카테고리: 생산성
+- 키워드 : to-do, calendar, habit formation, receipts, diary, focus timer, achievement, planner
+- 등급: 4+
+- 개인정보 처리방침 URL: https://github.com/EasyAndBeauty/DailyReceipt-Flutter/wiki/Privacy-policy
+- 저작권: 
+- 앱 미리보기 및 스크린샷:
 
 ---
 ## 📱 예시 화면
